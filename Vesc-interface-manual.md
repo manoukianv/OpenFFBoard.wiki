@@ -51,9 +51,13 @@ Since the release 5.03 dev 51 release, the vesc firmware include all necessary c
 
 You can get any release after 5.03 to build this setup. Currently the 5.3 release is work on progress, i build and share for you the required Firmware and the VescTools to setup you vesc. Take a look here to download it: [Vesc 5.3 dev release](https://github.com/manoukianv/vescFirmware4OpenFFBoard/releases)
 
-You can upgrade the firmware of the vesc with the vesc tools connected in USB: vesc power supply is mandatory and motor connected on the Vesc. NEVER turn on a vesc without a motor wired : you will burn vesc !!!
+You can upgrade the firmware of the vesc with the vesc tools connected in USB: vesc power supply is mandatory and motor connected on the Vesc.
 
+**!!!!  NEVER turn on a vesc without a motor wired : you will burn vesc !!!!**
+
+### Setup vesc
 This is not a tuto on how to setup a vesc, but in few word:
+
 1. Wire vesc, motor and encoder: all of them before power on the vesc.
 1. Start vesctools to setup
 1. In general/motor setup you motor in FOC, select the encoder and is resolution (ABI 10000ppr for my 2500 cpr for exemple)
@@ -61,5 +65,15 @@ This is not a tuto on how to setup a vesc, but in few word:
 1. In the FOC tab do a motor calibration, chose ENCODER instead of SENSORLESS and save
 1. In FOC/Encoder tab do a calibration and save
 1. In the RT/graph go to position tab, click on encoder and turn the motor shaft, graph must move when you turn, else you have an encoder setup issue
-1. In the bottom of the vesc tool : click on D0.20 to run motor in dutycyle : i must turn in CW direction. If not reverse the motor "general/motor" tab, and redo a sensor calibration (2 steps below)
+1. In general/motor/advanced change min current to 0.0A and frequency to 25000hz
+1. In the bottom of the vesc tool : click on D0.20 to run motor in dutycyle : i must turn in CW direction, click on stop button to stop it. If not reverse the motor "general/motor" tab, and redo a sensor calibration (2 steps below). If you have another issue try redo a detection and check the vesc documentation for more information. TIPS: on large motor use 5A, 0.3 duty cycle and 700 erpm to do the detection.
+1. If you are here and the motor turn in dutycyle, you can now test the torque force. With my mige 15015, i can run motor with I=0.7A and feel it counter when i try to rotate. Force is linear during a turn. If you feel force growth/reduce, you have a foc calibration issue.
 
+## Setup the OpenFFBoard to drive the motor
+In the Configurator, choose the VESC as driver.
+
+By default the CANBus speed is set to the default vesc CAN Bus so you don't need to change it. Check if the vesc status is ok and the encoder rate is around 1000, if not you can increase the canbus speed to increase it.
+
+When you move the wheel, the bargraph have to move.
+
+If you need, you can center it in the Axis tab: the VescDriver store the center position to keep it. If you want to erase the stored position, you have a button to reset it.
