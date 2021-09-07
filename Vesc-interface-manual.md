@@ -13,15 +13,15 @@ Vesc driver required an encoder to work in FOC mode and some upgrade, take a loo
 
 ## Wiring the VESC and OpenFFBoard
 
-|OpenFFBoard|TJA1051|VESC|
+|OpenFFBoard / disco|TJA1051|VESC|
 |----------------|:----------------:|------------------:|
 |5V|VCC|(2)|
 |GND |GND|(2)|
-|TX CAN|CTX||
-|RX CAN|CRX||
+|TX CAN (PD1)|CTX||
+|RX CAN (PDO)|CRX||
 ||CAN H|CAN H|
 ||CAN L|CAN L|
-|S CAN|S||
+|S CAN (PD2)|S||
 |3V|NC (1)||
 
 (1) The NC Pin on the TJA1051 is badly name : NC on one side, and 3V on the other side ;)
