@@ -41,7 +41,7 @@ In my case i use the Mige ABI encoder 2500cpr wiring like this:
 |Hall 3|Z wire| 
 
 ## VESC hardaware update
-* Replace the 2 stock shunt 0.001 ohm with the 0.005 ohm: this reduce the current range from -150/150A to -30/30A. By reducing the range we increase the accuracy of current's samples. It's reduced the noise and vibration in the wheel.
+* Replace the 2 stock shunt 0.001 ohm with the 0.005 ohm: this reduce the current range from -150/150A to -30/30A. By reducing the range we increase the accuracy of current's samples. It reduces noise and vibrations in the wheel.
 * If you want to use an ABZ encoder on the VESC Remove the 3 capacitor and resistance on Hall 1, 2 and 3 on Vesc 4.x
 
 # Software
