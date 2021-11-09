@@ -80,4 +80,4 @@ If you need, you can center it in the Axis tab: the VescDriver store the center 
 
 # Contribution
 
-![Wiring Design](https://www.dropbox.com/s/0drc02w5u76eyx5/vesc_3rdparty.jpg?dl=0)
+![Wiring Design](https://www.dropbox.com/s/0drc02w5u76eyx5/vesc_3rdparty.jpg?dl=1)
