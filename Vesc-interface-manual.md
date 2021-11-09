@@ -77,3 +77,7 @@ By default the CANBus speed is set to the default vesc CAN Bus so you don't need
 When you move the wheel, the bargraph have to move.
 
 If you need, you can center it in the Axis tab: the VescDriver store the center position to keep it. If you want to erase the stored position, you have a button to reset it.
+
+# Contribution
+Wiring Design
+![](https://photos.app.goo.gl/LckpqehBqbhRiErNA)
