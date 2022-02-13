@@ -14,14 +14,14 @@ This encoder uses RS422, so it has be connected to the COMM port for high speed 
 
 |VESC|MAX490|Mige BissC|
 |----------------|:----------------:|------------------:|
-|5V|VCC|VCC|
-|GND |GND|GND|
+|5V|VCC|VCC (red)|
+|GND |GND|GND (black)|
 |ADC (CLK)|TXD||
 |ADC2 (MISO)|RSD||
-||A|SLO+|
-||B|SLO-|
-||Z|MA-|
-||Y|MA+|
+||A|SLO+ (green)|
+||B|SLO- (green/black)|
+||Z|MA- (blue/black)|
+||Y|MA+ (blue)|
 
 
 # Software
